@@ -37,7 +37,7 @@ include_once("connection.php");
                 } 
                 // 2. Validate email format (Use ! to check if validation fails)
                 elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-                    echo "<div class='alert alert-danger'>Error: Invalid email format!</div>";
+                    (echo "<div class='alert alert-danger'>Error: Invalid email format!</div>";)
                 } 
                 // 3. If all checks pass, proceed to database
                 else {
